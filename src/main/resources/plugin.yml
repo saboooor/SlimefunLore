@@ -1,0 +1,20 @@
+## CHANGE this to the name of your plugin.
+name: SlimefunLore
+
+## CHANGE this to your username.
+author: LuminescentDev
+
+## CHANGE this to a meaninful but short description of your plugin.
+description: A fun addon
+
+## CHANGE this to the path of the class that extends JavaPlugin.
+main: dev.luminescent.slimefunlore.SlimefunLore
+
+## This is required and marks Slimefun as a plugin dependency.
+depend: [Slimefun]
+
+## This value is automatically replaced by the version specified in your pom.xml file, do not change this.
+version: ${project.version}
+
+## This is the minimum minecraft version required to run your plugin.
+api-version: 1.14
